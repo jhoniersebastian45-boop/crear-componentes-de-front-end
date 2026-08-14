@@ -1,59 +1,123 @@
-*{
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #ffffff;
-    color: #000000;
+.contenedor {
+    width: 900px;
+    margin: 30px auto;
     display: flex;
-    min-height: 100vh;  
+    background-color: white;
 }
 
-body > aside:first-of-type {
-    width: 43%;
-    min-height: 100vh;
-    background: #6e91d3;
-    padding: 45px 55px;
-    position: relative;
-    overflow: hidden;
-}
-
-body > aside:first-of-type > h1 {
-    display: none;
-}
-
-
-header {
+aside {
+    width: 30%;
+    background-color: #1d3557;
+    color: white;
+    padding: 25px;
     text-align: center;
-    margin-bottom: 35px;
 }
 
-header img {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
+aside img {
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
-    border: 12px solid rgb(255, 255, 255);
-    display: block;
-    margin: 0 auto 20px;
+    object-fit: cover;
+}
+
+aside h1 {
+    margin-bottom: 5px;
+}
+
+aside h2 {
+    color: #a8dadc;
+    margin-top: 30px;
+}
+
+aside p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+main {
+    width: 70%;
+    padding: 30px;
+}
+
+main h2 {
+    color: #1d3557;
+    border-bottom: 2px solid #1d3557;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+
+.experiencia {
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 4px solid #457b9d;
+}
+
+.experiencia h3 {
+    color: #457b9d;
+    margin-bottom: 5px;
+}
+
+.educacion {
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 4px solid #457b9d;
+}
+
+.educacion h3 {
+    color: #457b9d;
+}
+
+ul {
+    line-height: 2;
+}
+
+.proyecto {
+    background-color: #f1f1f1;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #457b9d;
+}
+
+.proyecto h3 {
+    color: #1d3557;
+}
+
+hr {
+    border: 1px solid #457b9d;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .contenedor {
+        width: 100%;
+        display: block;
+        margin: 0;
+    }
+
+    aside {
+        width: auto;
+    }
+
+    main {
+        width: auto;
+        padding: 20px;
+    }
 
 }
 
-header h1 {
-    color: #ffffff;
-    font-size: 42px;
-    line-height: 0.95;
-    font-weight: 800;
-    margin-bottom: 12px;
 
-}
 
-header p{
-    font-size: 23px;
-    color: #84d1e4;
-
-}
 
